@@ -1,0 +1,85 @@
+{
+  "name": "team-management-skills",
+  "title": "Team Management Skills",
+  "headline": "managers and team leads who want better one-on-ones, specific feedback, real delegation and fair performance reviews",
+  "description": "Team management agent skills: 1:1s, feedback, reviews, PIPs, OKRs",
+  "intro": "Team Management Skills is a free, open-source collection of 18 agent skills for managers and team leads: one-on-one meetings, constructive feedback, delegation, team goals and OKRs, performance reviews, performance improvement plans (PIPs), promotion cases, conflict between team members and a first-90-days plan for new managers. Each skill is a SKILL.md file that teaches an AI agent what to ask first, the order of work, the traps and the checks for one management task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For first-time managers, team leads, founders with their first hires and experienced managers who want a second pair of eyes before a hard conversation. You get skills that prepare one-on-ones and career talks, turn vague reactions into feedback people can act on, write delegation briefs and team goals, draft fair reviews and promotion cases, plan underperformance and conflict conversations, and design meetings and working agreements the team chooses. The agent drafts and checks; it never sends messages, changes calendars or submits HR documents without your OK.",
+  "notice": "These skills help with everyday management. They are not legal or HR advice. Rules on performance plans, warnings, dismissal, leave and consultation differ by country and company, so check your company policy and talk to HR or an employment lawyer before any formal step.",
+  "accent": "#2b3f6c",
+  "category": "productivity",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "management",
+    "team-management",
+    "people-management",
+    "engineering-management",
+    "leadership",
+    "new-manager",
+    "one-on-one",
+    "feedback",
+    "delegation",
+    "performance-review",
+    "performance-management",
+    "okrs",
+    "retrospective",
+    "onboarding",
+    "career-development"
+  ],
+  "tryFirst": [
+    {
+      "problem": "My one-on-ones have turned into status updates.",
+      "skill": "one-on-one-meeting"
+    },
+    {
+      "problem": "I need to tell someone their work is not good enough, and I don't know how to say it.",
+      "skill": "specific-feedback-builder"
+    },
+    {
+      "problem": "I'm doing everything myself and my team keeps coming back to me for decisions.",
+      "skill": "delegation-brief"
+    },
+    {
+      "problem": "Review season is here and I have a pile of notes for each person.",
+      "skill": "performance-review-writer"
+    },
+    {
+      "problem": "Two people on my team can't work together anymore.",
+      "skill": "team-conflict-mediation"
+    },
+    {
+      "problem": "I just got promoted and now I manage my former teammates.",
+      "skill": "new-manager-first-90-days"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How often should a manager have one-on-ones with direct reports?",
+      "a": "Weekly or every two weeks is common, usually for about 30 minutes. Weekly suits new hires, new managers and times of change; much less often and the meeting tends to become a catch-up of stale news."
+    },
+    {
+      "q": "How do I give constructive feedback to an employee?",
+      "a": "Describe one specific moment, the behavior you saw and its effect, then make one clear request or ask a question. Give it soon and in private, avoid labels about character, and listen to their view before deciding what happened."
+    },
+    {
+      "q": "What should a performance improvement plan (PIP) include?",
+      "a": "Measurable expectations, the support the company will give, start and end dates with check-in dates, and the possible outcomes. It should follow earlier documented feedback, go through your HR process, and respect the employment rules where you work."
+    },
+    {
+      "q": "How do I delegate without micromanaging?",
+      "a": "Describe the outcome rather than the method, say plainly how much decision authority comes with the task, and agree check-in points in advance. Between check-ins, let the person work, and answer their questions with \"what do you suggest?\" first."
+    },
+    {
+      "q": "What should a new manager do in the first 90 days?",
+      "a": "Listen first: hold a one-on-one with every report and meet key partners before changing anything. Then pick one or two early wins the team asked for, agree priorities with your own boss, and hand off most of your old individual work."
+    },
+    {
+      "q": "How many OKRs or goals should a team have?",
+      "a": "Two or three for most teams. Each should describe an outcome with a few measures that have a starting value and a target, and the plan should list what the team will not do this period."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "team-management-skills",
+  "description": "Managers and team leads who want better one-on-ones, specific feedback, real delegation and fair performance reviews. 18 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "team-management-skills",
+      "source": "./",
+      "description": "Managers and team leads who want better one-on-ones, specific feedback, real delegation and fair performance reviews. 18 skills.",
+      "category": "productivity"
+    }
+  ]
+}
