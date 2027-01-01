@@ -6,6 +6,8 @@
 
 **[Browse and search the skills on the website](https://asimcreative.github.io/team-management-skills/)**
 
+If these skills save you time, a ⭐ star on GitHub helps other people find them.
+
 > **Note:** These skills help with everyday management. They are not legal or HR advice. Rules on performance plans, warnings, dismissal, leave and consultation differ by country and company, so check your company policy and talk to HR or an employment lawyer before any formal step.
 
 ## Install
